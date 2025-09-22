@@ -1,0 +1,1076 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;}
+
+.header {
+  position: relative;
+}
+
+.nav1 {
+  position: fixed;
+  background-color: pink;
+  height: 50px;
+  width: 100%;
+  z-index: 10;
+  top: 0;
+  left: 0;
+}
+
+.homeicon {
+  color: #fff;
+  font-size: 22px;
+  padding-top: 14px;
+  padding-left: 20px;
+  float: left;
+}
+
+input[type="text"] {
+  width: 240px;
+  height: 30px;
+  background-color: rgb(250, 250, 252);
+  border-radius: 20px;
+  margin-top: 10px;
+  margin-left: 70px;
+  border: 0;
+  padding-left: 15px;
+  float: left;
+}
+
+.searchicon {
+  font-size: 15px;
+  color: #555;
+  margin-top: 17px;
+  margin-left: -30px;
+  float: left;
+}
+
+.headerlinks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  float: right;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  height: 50px;
+}
+
+.list li {
+  float: left;
+  margin-top: 10px;
+  margin-left: 25px;
+}
+
+.list li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.list li a:hover {
+  text-decoration: underline;
+}
+
+.div1{
+    
+    text-align: center;
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/perfume.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    
+   }
+   .s1{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.2);
+    
+   }
+   .we{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: 30px;
+
+   }
+ 
+.we h2 { 
+    font-weight: bold;
+    text-transform: uppercase;
+    
+}
+.we p { 
+    font-family: Arial, Helvetica, sans-serif; 
+    }
+
+
+.btn1{
+    height: 50px;
+    width: 100px;
+    border-radius: 15px;
+    border: 2px solid beige;
+    background-color: beige;
+    color: black;
+    
+}
+.btn2{
+    height: 50px;
+    width: 100px;
+    border-radius: 15px;
+    border: 2px solid rgb(240, 140, 156) ;
+    background-color: rgb(240, 140, 156);
+    color: white;
+}
+.btn1:hover{
+    background-color:aliceblue ;
+}
+.btn2:hover{
+    background-color: pink;
+    border: solid pink;
+}
+.div2{
+    height: 400px;
+}
+.welcome{
+    margin-left: 520px;
+    margin-top: 10px;
+}
+.welcome-line{
+     display: block;
+    width: 60px;
+    height: 3px;
+    background-color: pink;
+    margin: 0 auto 30px;
+}
+.square1{
+    border: 2px solid rgb(240, 140, 156);
+    border-radius: 10px;
+    width: 350px;
+    height: 200px;
+    text-align: center;
+    float: left;
+    margin-left: 50px;
+    
+}
+
+.square1 b{
+    font-family:'Times New Roman', Times, serif;
+    margin-top: 100px;
+}
+.square1 p{
+    margin-top: 60px;
+}
+.square1 a{
+    
+}
+.square1:hover{
+    transform-origin: top left; 
+    background-color:   pink;
+ ;
+}
+
+.square2{
+    border: 2px solid rgb(240, 140, 156);
+    border-radius: 10px;
+    width: 350px;
+    height: 200px;
+    text-align: center;
+    float: left;
+    margin-left: 50px;
+}
+.square2 b{
+    font-family:'Times New Roman', Times, serif;
+    margin-top: 100px;
+}
+.square2 p{
+    margin-top: 60px;
+}
+.square2 a{
+    
+}
+.square2:hover{
+    background-color: pink;
+}
+.square3{
+    border: 2px solid rgb(240, 140, 156);
+    border-radius: 10px;
+    width: 350px;
+    height: 200px;
+    text-align: center;
+    float: left;
+    margin-left: 50px;
+}
+.square3 b{
+    font-family:'Times New Roman', Times, serif;
+    margin-top: 40px;
+}
+.square3 p{
+    margin-top: 60px;
+}
+.square3 a{
+    
+}
+.square3:hover{
+    background-color:pink;
+}
+.div3{
+    background-color:rgb(232, 184, 193);
+    margin-top: 100px;
+    height: 700px;
+}
+.featured{
+    font-weight: bold;
+    margin-left: 520px;
+    margin-top: 100px;
+}
+
+
+
+.perfume1{
+    float: left;
+    margin-left: 100px;
+    position: relative;
+    
+}
+.overlay-p1{
+   
+  position: absolute;
+  top: 0;                       
+  left: 0;                      
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;                 
+  transition: opacity 0.4s; 
+}
+.perfume1:hover .overlay-p1 {
+    opacity: 1;
+}
+.icons1 a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  
+}
+
+.perfume2{
+    float: left;
+    margin-left: 100px;
+    position: relative;
+    
+}
+.overlay-p2{
+   
+  position: absolute;
+  top: 0;                       
+  left: 0;                      
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;                 
+  transition: opacity 0.4s; 
+}
+.perfume2:hover .overlay-p2 {
+    opacity: 1;
+}
+.icons2 a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  
+}
+.perfume3{
+    float: left;
+    margin-left: 50px;
+    position: relative;
+}
+.overlay-p3{
+   
+  position: absolute;
+  top: 0;                       
+  left: 0;                      
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;                 
+  transition: opacity 0.4s; 
+}
+.perfume3:hover .overlay-p3 {
+    opacity: 1;
+}
+.icons3 a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  
+}
+
+
+
+
+.perfume4{
+    float: left;
+    margin-left: 100px;
+    margin-top: 50px;
+    position: relative;
+}
+.overlay-p4{
+   
+  position: absolute;
+  top: 0;                       
+  left: 0;                      
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;                 
+  transition: opacity 0.4s; 
+}
+.perfume4:hover .overlay-p4 {
+    opacity: 1;
+}
+.icons4 a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  
+}
+
+
+   
+.perfume5{
+    float: left;
+    margin-left: 100px;
+    margin-top: 50px;
+    position: relative;
+}
+.overlay-p5{
+   
+  position: absolute;
+  top: 0;                       
+  left: 0;                      
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;                 
+  transition: opacity 0.4s; 
+}
+.perfume5:hover .overlay-p5 {
+    opacity: 1;
+}
+.icons5 a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  
+}
+.perfume6{
+    float: left;
+    margin-left: 50px;
+    margin-top: 50px;
+    position: relative;
+}
+.overlay-p6{
+   
+  position: absolute;
+  top: 0;                       
+  left: 0;                      
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 0;                 
+  transition: opacity 0.4s; 
+}
+.perfume6:hover .overlay-p6 {
+    opacity: 1;
+}
+.icons6 a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 18px;
+  text-decoration: none;
+  
+}
+.div4 {
+  background: #fff;
+  padding: 60px 40px;
+}
+
+.what {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-transform: capitalize;
+  position: relative;
+}
+.what::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: pink;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+.cubes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cube {
+  border: 2px solid pink;
+  border-radius: 10px;
+  padding: 25px 20px;
+  text-align: center;
+  background:white;
+  transition: all 0.3s ease;
+}
+
+.cube h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: black;
+}
+.cube h3 i{
+  color: rgb(245, 132, 151);
+  margin-right: 10px;
+  
+}
+
+.cube p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(0, 0, 0, 0.283);
+}
+
+.cube:hover {
+  background: pink;
+  color: white;
+  
+  
+}
+.cube:hover h3,
+.cube:hover p , .cube:hover h3 i{
+  color: white;
+}
+
+
+.div5{
+    height: 500px;
+    width: 1200px;
+    display: flex;
+}
+.why{
+    
+}
+.div5 img{
+    
+    margin-left: 200px;
+}
+.why h1{
+  font-weight: bold;
+}
+.why p{
+  text-transform:capitalize;
+  margin-left: 15px;
+  color: #333;
+}
+.b1 ,.b2 ,.b3 ,.b4{
+  margin-top: 20px;
+}
+.slider-dots-container {
+  text-align: center; 
+  margin-top: 10px;
+  margin-left: 190px;
+  
+}
+
+.dot {
+  cursor: pointer; 
+  height: 15px;
+  width: 15px;
+  margin: 0 5px; 
+  background-color: #bbb; 
+  border-radius: 50%; 
+  display: inline-block; 
+  transition: background-color 0.6s ease; 
+}
+
+.dot.active,
+.dot:hover {
+  background-color: #717171; 
+}
+.div6{
+    background-image:url(../images/image1.jpg);
+    height: 350px;
+    background-size: cover;
+    background-attachment: fixed;
+    align-items: center;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+}
+.overlay6 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4); 
+  z-index: 1;
+}
+.box-container {
+  position: relative;
+  z-index: 2; 
+  display: flex;
+  justify-content: space-around;
+  width: 90%;
+  max-width: 1000px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+.box i {
+  font-size: 40px;
+  color:rgb(240, 140, 156) ;
+  margin-top: 60px;
+  margin-left: 120px;
+  
+}
+
+.box h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  margin-top: 20px;
+  margin-left: 120px;
+}
+
+.box p {
+  margin: 0;
+  font-size: 16px;
+  margin-top: 10px;
+  margin-left: 120px;
+}
+
+
+.div7 {
+  height: auto;
+  padding: 50px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+
+.div7 h2 {
+  font-size: 32px;
+  font-weight: bold;
+  text-transform: lowercase;
+  margin: 0 auto 40px;
+  text-align: center;
+  width: fit-content;
+}
+
+
+.div7 h2::after {
+  
+                
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: rgb(240, 140, 156);
+  margin: 8px auto 0;
+}
+
+
+
+.div7 .card {
+  border: 1.5px solid rgb(240, 140, 156);
+  border-radius: 12px;
+  padding: 20px;
+  width: 250px;
+  display: inline-block;
+  vertical-align: top;
+  transition: background-color 0.3s ease;
+  margin: 120px 20px 0 20px;
+  text-align: center;
+}
+
+
+.div7 .card:hover {
+  background-color: pink;
+}
+
+.card h3 {
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center; 
+
+}
+
+.price-circle {
+  width: 100px;
+  height: 100px;
+  border: 2px solid rgb(240, 140, 156);
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+.price-circle b {
+  font-size: 28px;
+  color: #000;
+}
+
+.price-circle span {
+  font-size: 12px;
+  color: #000;
+}
+
+.card p {
+  margin: 8px 0;
+  font-weight: 600;
+  color: #000;
+  font-size: 14px;
+}
+
+.btn3 {
+  margin-top: 15px;
+  padding: 8px 20px;
+  border: 1.5px solid rgb(240, 140, 156);
+  border-radius: 8px;
+  background-color: transparent;
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.btn3:hover {
+  background-color: rgb(240, 140, 156);
+  color: white;
+}
+.div8 {
+    height: 400px;
+    background-image: url(../images/image1.jpg); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.div8::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); 
+}
+
+.div8-content {
+    display: flex;
+    justify-content: space-around;
+    width: 80%;
+    z-index: 1; 
+}
+
+.girl1,
+.girl2 {
+    text-align: center;
+    
+    padding: 20px;
+    border-radius: 10px;
+   color: white;
+    width: 45%; }
+
+.girl1 img,
+.girl2 img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    border: 3px solid #fff;
+    
+    
+}
+
+.profile-info h2 {
+    font-size: 1.5em;
+    margin: 10px 0;
+    color:white;
+}
+
+.profile-info p {
+    font-size: 0.9em;
+    color: white;
+}
+
+
+/* حاوية القسم */
+.div9 {
+  text-align: center;
+  padding: 50px 0;
+  background-color: #f8f8f8;
+}
+
+/* عنوان القسم */
+.team-title {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* الخط الوردي تحت العنوان */
+.team-line {
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: pink;
+  margin: 0 auto 30px;
+}
+
+/* الحاوية العامة للكروت */
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* الكارد */
+.team-square {
+  width: 300px;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* حاوية الصورة */
+.team-img {
+  position: relative;
+  overflow: hidden;
+}
+
+/* الصورة */
+.team-img img {
+  width: 100%;
+  height: 300px;
+  display: block;
+  transition: 0.3s ease;
+}
+
+/* طبقة التغميق فوق الصورة */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(226, 140, 169, 0.5); /* لون وردي شفاف */
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: 1;
+}
+
+/* أيقونات السوشيال */
+.team-icons {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: 2;
+}
+
+.team-icons a {
+  color: white;
+  font-size: 18px;
+  transition: 0.3s ease;
+}
+
+/* معلومات الشخص */
+.team-info {
+  padding: 20px;
+  transition: 0.3s ease;
+}
+
+.team-info-title {
+  font-size: 1.5em;
+  margin-bottom: 5px;
+  color: black;
+  transition: 0.3s ease;
+}
+
+.team-info-p {
+  font-size: 1em;
+  color: #777;
+  transition: 0.3s ease;
+}
+
+/* تأثير hover */
+.team-square:hover {
+  background-color: pink;
+}
+
+.team-square:hover .overlay {
+  opacity: 1;
+}
+
+.team-square:hover .team-icons {
+  opacity: 1;
+}
+
+.team-square:hover .team-info-title,
+.team-square:hover .team-info-p {
+  color: white;
+}
+
+
+
+.div10{
+    height: 700px;
+    margin-top: 200px;
+}
+.news-title{
+ margin-top: -190px;
+ text-align: center;
+ text-transform: capitalize;
+ font-size: 30px;
+}
+.news-line{
+     display: block;
+    width: 60px;
+    height: 3px;
+    background-color: pink;
+    margin: 0 auto 30px;
+}
+.news-container{
+     width: 80%;
+margin: auto;
+}
+.news-parent{
+ height: auto;
+ margin-top: 50px;
+overflow: auto;
+}
+.news-item{
+ width: 30%;
+ text-align: center;
+ height: auto;
+ float: left;
+ border: 1px solid pink;
+ border-radius: 10px;
+ position: relative;
+}
+.news-item:after{
+ position: absolute;
+ content: "";
+ width: 100%;
+ height: 0;
+ top: 0;
+ left: 0;
+ background-color:pink;
+ transition: .5s;
+ opacity: .5;
+ border-radius: 10px;
+ z-index: -1;
+}
+.news-item:hover:after{
+width: 100%;
+height: 100%;
+opacity: 0.5;
+transition: 0.5s;
+}
+.news-item:hover .news-icons ul  {
+color: white;
+
+}
+.news-item:hover h3{
+ color: #fff;
+}
+
+.news-item:hover .news-icons p { color: rgb(2, 2, 153);
+}
+.news-icons ul {
+list-style: none;
+
+}
+.news-icons ul li{
+display: inline-block;
+margin-right: 15px;
+margin-top: 25px;
+}
+.news-icons h3{
+margin: 15px 0px;
+}
+.news-icons{
+ margin-bottom: 15px;
+}
+.news-read-more{
+ text-decoration: none;
+
+}
+.news-icons p{
+ margin-bottom: 25px;
+color: black;
+}
+.news-item img{
+ border-radius: 10px;
+ margin-top: 20px;
+}
+.mg{
+ margin: 0px 5%;
+}
+.ffff{
+ color: rgb(79, 79, 233);
+}
+
+
+
+.div11 {
+    background-color: pink;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.div11-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.div11-icons a {
+    color: #fff;
+    font-size: 2em;
+    transition: color 0.3s;
+    
+}
+
+.div11-icons a:hover {
+    color: pink;
+}
+
+.div11-footer p {
+    font-size: 0.8em;
+    color: white;
+}
